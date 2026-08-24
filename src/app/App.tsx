@@ -51,6 +51,8 @@ const CERTIFICATIONS = [
   },
 ];
 
+const RESUME_URL = "/Lakshya-Varshney-Resume.pdf";
+
 function useScrollSpy(ids: string[]) {
   const [active, setActive] = useState("home");
   useEffect(() => {
@@ -269,7 +271,8 @@ export default function App() {
                   Contact Me <Mail size={14} />
                 </button>
                 <a
-                  href="#"
+                  href={RESUME_URL}
+                  download="Lakshya-Varshney-Resume.pdf"
                   className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-slate-700 text-sm font-semibold border border-slate-200 hover:border-blue-200 hover:text-blue-600 transition-colors"
                 >
                   Resume <Download size={14} />
@@ -654,7 +657,8 @@ export default function App() {
 
             <Reveal delay={200}>
               <a
-                href="#"
+                href={RESUME_URL}
+                download="Lakshya-Varshney-Resume.pdf"
                 className="flex items-center gap-4 bg-blue-600 rounded-2xl px-6 py-5 hover:bg-blue-700 transition-colors group"
               >
                 <div className="w-12 h-12 rounded-xl bg-blue-500 flex items-center justify-center text-white flex-shrink-0">
@@ -717,7 +721,8 @@ export default function App() {
                   <Mail size={16} />
                 </a>
                 <a
-                  href="#"
+                  href={RESUME_URL}
+                  download="Lakshya-Varshney-Resume.pdf"
                   className="w-9 h-9 rounded-xl bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-blue-500 hover:text-white transition-colors"
                   aria-label="Download Resume"
                 >
